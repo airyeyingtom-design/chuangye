@@ -1,0 +1,56 @@
+{
+  "width": 1080,
+  "height": 1440,
+  "viewport_width": 375,
+  "safe_margin": 54,
+  "min_text_px": 14,
+  "elements": [
+    {
+      "id": "title",
+      "role": "text",
+      "box": [
+        72,
+        80,
+        850,
+        112
+      ],
+      "font_px": 88,
+      "fg": "#282823",
+      "bg": "#F4F0E7"
+    },
+    {
+      "id": "photo",
+      "role": "photo",
+      "box": [
+        72,
+        250,
+        936,
+        800
+      ]
+    },
+    {
+      "id": "date",
+      "role": "text",
+      "box": [
+        72,
+        1120,
+        630,
+        60
+      ],
+      "font_px": 48,
+      "fg": "#282823",
+      "bg": "#F4F0E7"
+    },
+    {
+      "id": "brand",
+      "role": "logo",
+      "box": [
+        72,
+        1260,
+        180,
+        60
+      ],
+      "source_ratio": 3
+    }
+  ]
+}
