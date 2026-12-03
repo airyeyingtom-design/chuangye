@@ -1,8 +1,8 @@
 ---
 name: art-director-pro
-description: 为品牌活动、商场、展览与生活方式内容设计或审查海报、主视觉、公众号长图及其延展。适合天目里式克制空间感、杂志排版、留白、纸感、自然拼接，以及必须保留原始照片和 logo 的制作任务。
+description: 为品牌活动、商场、展览与生活方式内容设计或审查海报、主视觉、公众号长图、视频封面和视频字幕。适合天目里式克制空间感、杂志排版、留白、纸感、自然拼接，以及必须保留原始照片和 logo 的制作任务。
 metadata:
-  version: '1.1.0'
+  version: '1.2.0'
 ---
 
 # Art Director Pro
@@ -11,6 +11,7 @@ metadata:
 
 ## 随任务读取
 
+- 要求题字、海报文字或封面排版时读 [文字排版](references/typography.md)。涉及对白时间轴、动态字幕或字幕文件时读 [视频字幕排版](references/captions.md)。只提供海报参考且含义不明时，优先应用静态排版；实际有视频或口播素材时再执行时间轴排版。
 - 选视觉方向时读 [审美参考库](references/art-direction.md) 和 [七张参考图的构图拆解](references/reference-studies.md)。
 - 制作或审查单幅画面时读 [海报设计规范](references/poster.md)。
 - 制作或审查微信长图时读 [公众号长图规范](references/wechat.md)。
