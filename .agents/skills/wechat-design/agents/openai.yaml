@@ -1,0 +1,6 @@
+interface:
+  display_name: "公众号设计"
+  short_description: "从逐步确认、字体排版到无缝长图动效交付，完稿复盘并持续学习更新"
+  default_prompt: "使用 $wechat-design 按已确认方案制作公众号，并按分步确认流程检查交付。"
+policy:
+  allow_implicit_invocation: true
